@@ -1,0 +1,82 @@
+{
+    "model": {
+        "type": "select",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "item/white_dye"
+        },
+        "cases": [
+            {
+                "when": "exit",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/exit"
+                }
+            },
+            {
+                "when": "check",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/check"
+                }
+            },
+            {
+                "when": "select",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/select"
+                }
+            },
+            {
+                "when": "blue",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/blue"
+                }
+            },
+            {
+                "when": "green",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/green"
+                }
+            },
+            {
+                "when": "orange",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/orange"
+                }
+            },
+            {
+                "when": "purple",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/purple"
+                }
+            },
+            {
+                "when": "red",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/red"
+                }
+            },
+            {
+                "when": "spectators",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/spectators"
+                }
+            },
+            {
+                "when": "yellow",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/default/yellow"
+                }
+            }
+        ]
+    }
+}

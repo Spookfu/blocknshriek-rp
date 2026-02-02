@@ -1,0 +1,40 @@
+{
+    "model": {
+        "type": "select",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "item/nether_star"
+        },
+        "cases": [
+            {
+                "when": "left",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/arrows/left_arrow"
+                }
+            },
+            {
+                "when": "right",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/arrows/right_arrow"
+                }
+            },
+            {
+                "when": "left-blocked",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/arrows/left_arrow-blocked"
+                }
+            },
+            {
+                "when": "right-blocked",
+                "model": {
+                    "type": "model",
+                    "model": "item/ui/arrows/right_arrow-blocked"
+                }
+            }
+        ]
+    }
+}

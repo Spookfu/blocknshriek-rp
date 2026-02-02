@@ -1,0 +1,67 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/red.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE000"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/orange.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE001"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/yellow.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE002"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/green.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE003"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/blue.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE004"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/purple.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE005"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/default/spectators.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE006"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:item/ui/select.png",
+            "ascent": 8,
+            "height": 10,
+            "chars": ["\uE007"]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:text/book.png",
+            "ascent": 10,
+            "height": 110,
+            "chars": ["\uE008"]
+        }
+    ]
+}
